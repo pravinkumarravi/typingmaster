@@ -233,6 +233,40 @@ const STAGE_SCENES: Record<number, { poster: string; scenes: VideoScene[]; theor
     ],
     mistake: 'Panicking after one typo and triggering a streak of consecutive errors.',
   },
+  7: {
+    poster: '/assets/lesson-homerow.jpg',
+    scenes: [
+      {
+        id: 'l7-s1',
+        title: '1. Look-Ahead Paragraph Flow',
+        durationSec: 6,
+        caption: 'Just as the PDF teaches: focus on the content you are typing—never stare down at your fingertips!',
+        narration: 'Speed comes from calm rhythm and look-ahead reading. Let your eyes float one word ahead so your fingers move continuously without hesitation.',
+        visualType: 'illustration',
+        imageSrc: assetUrl('/assets/lesson-homerow.jpg'),
+        pins: [
+          { x: 40, y: 47, label: 'Keep F anchored', color: '#3B82F6' },
+          { x: 58, y: 47, label: 'Keep J anchored', color: '#06B6D4' },
+          { x: 49, y: 71, label: 'Look at copy, not keys', color: '#8B5CF6' },
+        ],
+      },
+      {
+        id: 'l7-s2',
+        title: '2. Budget VI Speed Passages (Ex. 14–20)',
+        durationSec: 7,
+        caption: 'Master wisdom sentences, pangrams, symbols, numbers, and full Indian English passages smoothly.',
+        narration: 'Trust the home row anchors, keep your wrists light, and glide smoothly across letters, capitals, punctuation, and numbers.',
+        visualType: 'hand-demo',
+        demoSequence: ['L', 'o', 's', 't', ' ', 't', 'i', 'm', 'e', ' ', '2', '0', '2', '6', '.'],
+        focusKeys: ['f', 'j', ' ', '2', '0', '6', '.'],
+      },
+    ],
+    theory: [
+      { title: 'Touch Method (Ex. 14)', detail: 'Read letter-by-letter carefully for tricky words so accuracy stays 94%+.' },
+      { title: 'Full Passage Endurance', detail: 'Maintain calm breathing and uniform keystroke spacing across long paragraphs.' },
+    ],
+    mistake: 'Rushing through punctuation or glancing at the keyboard during capital letters.',
+  },
 }
 
 export const LESSONS: Lesson[] = CURRICULUM_STAGES.map((stage) => {

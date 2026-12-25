@@ -1,241 +1,221 @@
 {
-  "version": "2.0.0",
+  "version": "3.0.0-pdf-budget",
   "wordBank": {
     "homeRow": [
-      "a", "as", "ad", "sad", "lad", "fad", "dad", "ask", "all", "fall",
-      "add", "all", "dash", "gash", "glad", "half", "hall", "hash", "lash",
-      "ash", "alas", "flask", "flash", "glass", "salad", "shall", "slash",
-      "gala", "slag", "alfalfa", "jag", "jak", "lag", "sag", "hag", "gag",
-      "fads", "lads", "dads", "asks", "falls", "halls", "galls", "flags",
-      "flag", "laugh"
+      "add", "as", "ha", "gas", "hag", "gag", "ask", "ass", "fad", "all", "fall",
+      "flag", "gash", "jag", "gall", "flash", "glass", "sad", "hall", "hash",
+      "shall", "shad", "dala", "half", "flask", "agg", "kala", "lash", "kaka",
+      "alas", "asks", "lads", "flags", "fag", "sags", "galls", "halls", "salad",
+      "jak", "has", "jags", "gaff", "dash", "slash", "flasks", "lad", "adds",
+      "lakhs", "dhalls", "shah", "dalal"
+    ],
+    "topRow": [
+      "to", "tie", "too", "tope", "tot", "toy", "tri", "tree", "true", "tour",
+      "rope", "row", "rat", "out", "pity", "porter", "poor", "pope", "poppet",
+      "port", "upper", "trip", "towel", "worry", "roop", "rooty", "root",
+      "repute", "power", "peep", "yello", "yellow", "queer", "quite",
+      "quiet", "dead", "rails", "sales", "agile", "isles", "should", "liquid",
+      "shower", "saddle", "idols", "jaded", "sails", "filed", "legal", "folder",
+      "sledge", "squall", "larger", "grade", "jails", "lakes", "roses", "rupee",
+      "squeal", "fields", "lulled", "dislike", "apple", "dirks", "lease", "equip",
+      "skill", "easels", "dollar", "poorer", "require", "asked", "forks", "hedge",
+      "would", "grass", "jokers", "jailer", "equals", "refresh", "fails", "usual",
+      "liked", "walks", "peaks", "orders", "follow", "drawls", "defiles"
+    ],
+    "bottomRow": [
+      "fox", "wax", "zoo", "ooz", "zip", "zax", "size", "lozy", "cozy", "razer",
+      "zeal", "maza", "maze", "zulum", "zinky", "zone", "zebra", "van", "xmas",
+      "sun", "vain", "elbow", "come", "aunt", "zero", "model", "visit", "zigzag",
+      "volume", "moon", "bombay", "zoology", "zerasia", "vulture", "victoria",
+      "zamindar", "amazed", "journal", "gambols", "pickling", "vineyard",
+      "grizzled", "except", "jackets", "fixture", "austrian", "appeared",
+      "frequent", "logical", "student", "spacing", "movement", "joyfully",
+      "premises", "sixfold", "succeed", "western", "examined", "accuracy",
+      "fortress", "daybook", "lecture", "neither", "vexation", "quantity",
+      "executor", "kindled", "general", "private", "practice", "question",
+      "deduction", "jingled", "amulets", "service", "produces", "requires",
+      "judicious", "jumbled", "arrival", "relative", "provoked", "starting",
+      "materials", "swivels", "fizzed", "possible", "somewhat", "cylinder",
+      "assessment", "violets", "regaled", "becoming", "gracious", "thousand",
+      "appearance"
     ],
     "general": [
-      "air", "all", "and", "are", "art", "ask", "ate", "bad", "bag", "bat",
-      "bed", "bee", "big", "bit", "box", "boy", "bus", "but", "buy", "can",
-      "cap", "car", "cat", "cup", "cut", "day", "did", "dig", "dog", "dot",
-      "dry", "due", "ear", "eat", "egg", "end", "eye", "far", "few", "fit",
-      "fix", "fly", "for", "fun", "gap", "get", "got", "gum", "had", "has",
-      "hat", "her", "hid", "hit", "hot", "how", "ice", "ill", "ink", "its",
-      "jam", "jar", "jaw", "jet", "job", "joy", "key", "kid", "kin", "kit",
-      "lap", "law", "lay", "led", "leg", "let", "lid", "lie", "lip", "lit",
-      "log", "lot", "low", "mad", "man", "map", "mat", "may", "men", "met",
-      "mix", "mod", "mom", "mop", "mud", "mug", "nap", "net", "new", "nod",
-      "not", "now", "nut", "oak", "odd", "off", "oil", "old", "one", "opt",
-      "out", "owe", "own", "pad", "pan", "pat", "paw", "pay", "pea", "pen",
-      "pet", "pie", "pin", "pit", "pod", "pop", "pot", "pro", "pub", "put",
-      "rag", "ran", "rat", "raw", "ray", "red", "rid", "rim", "rip", "rob",
-      "rod", "rot", "row", "rub", "rug", "run", "sad", "sat", "saw", "say",
-      "sea", "see", "set", "sew", "shy", "sip", "sir", "sit", "six", "ski",
-      "sky", "sly", "sob", "son", "sow", "soy", "spa", "spy", "sub", "sum",
-      "sun", "tab", "tag", "tan", "tap", "tar", "tax", "tea", "ten", "the",
-      "tie", "tin", "tip", "toe", "ton", "too", "top", "tow", "toy", "try",
-      "tub", "tug", "two", "use", "van", "vat", "vet", "via", "vow", "war",
-      "was", "wax", "way", "web", "wed", "wet", "who", "why", "wig", "win",
-      "wit", "won", "wow", "yak", "yam", "yap", "yaw", "yea", "yes", "yet",
-      "you", "zap", "zen", "zig", "zip", "zoo",
-      "area", "dark", "data", "date", "dead", "deaf", "deal", "dear", "deep",
-      "desk", "dial", "diet", "dirt", "dish", "disk", "dock", "door", "dose",
-      "drag", "draw", "drop", "drug", "drum", "dual", "duck", "dull", "dust",
-      "duty", "each", "earn", "ease", "east", "easy", "edge", "edit", "else",
-      "emit", "epic", "even", "ever", "evil", "exam", "exit", "face", "fact",
-      "fade", "fail", "fair", "fake", "fall", "fame", "farm", "fast", "fate",
-      "fear", "feat", "feed", "feel", "feet", "fell", "felt", "file", "fill",
-      "film", "find", "fine", "fire", "firm", "fish", "fist", "flag", "flat",
-      "fled", "flow", "fold", "folk", "fond", "food", "foot", "fork", "form",
-      "fort", "foul", "four", "free", "frog", "from", "fuel", "full", "fund",
-      "gain", "game", "gate", "gave", "gear", "gift", "girl", "give", "glad",
-      "glow", "glue", "goal", "gold", "golf", "gone", "good", "grab", "gray",
-      "grew", "grid", "grin", "grip", "grow", "hair", "half", "hall", "halt",
-      "hand", "hang", "hard", "harm", "hate", "have", "head", "heal", "hear",
-      "heat", "heel", "held", "hell", "help", "here", "hero", "hide", "high",
-      "hike", "hill", "hint", "hire", "hold", "hole", "home", "hook", "hope",
-      "horn", "host", "hour", "huge", "hung", "hunt", "hurt", "idea", "idle",
-      "iron", "item", "jack", "jail", "jazz", "join", "joke", "jump", "june",
-      "just", "keen", "keep", "kept", "kick", "kill", "kind", "king", "kiss",
-      "knee", "knew", "knit", "knot", "know", "lack", "lady", "laid", "lake",
-      "lamp", "land", "lane", "last", "late", "lead", "leaf", "lean", "leap",
-      "left", "lens", "less", "liar", "life", "lift", "like", "limb", "line",
-      "link", "lion", "list", "live", "load", "loan", "lock", "logo", "long",
-      "look", "loop", "lord", "lose", "loss", "lost", "loud", "love", "luck",
-      "lung", "made", "mail", "main", "make", "male", "mall", "many", "mark",
-      "mask", "mass", "mate", "math", "meal", "mean", "meat", "meet", "melt",
-      "menu", "mere", "mess", "mild", "mile", "milk", "mill", "mind", "mine",
-      "mint", "miss", "mode", "mood", "moon", "more", "most", "move", "much",
-      "must", "myth", "nail", "name", "near", "neat", "neck", "need", "nest",
-      "news", "next", "nice", "nine", "node", "none", "noon", "norm", "nose",
-      "note", "noun", "oath", "obey", "odds", "okay", "once", "only", "onto",
-      "open", "oral", "oven", "over", "pace", "pack", "page", "paid", "pain",
-      "pair", "pale", "palm", "park", "part", "pass", "past", "path", "peak",
-      "peer", "pick", "pile", "pill", "pink", "pipe", "plan", "play", "plot",
-      "plug", "plus", "poem", "poet", "poll", "pond", "pool", "poor", "port",
-      "pose", "post", "pour", "pray", "prep", "prey", "pure", "push", "quit",
-      "quiz", "race", "rack", "rage", "rail", "rain", "rank", "rare", "rate",
-      "read", "real", "rear", "rely", "rent", "rest", "rice", "rich", "ride",
-      "ring", "rise", "risk", "road", "rock", "role", "roll", "roof", "room",
-      "root", "rope", "rose", "rude", "ruin", "rule", "rush", "rust", "safe",
-      "said", "sail", "sake", "sale", "salt", "same", "sand", "save", "scan",
-      "seal", "seat", "seed", "seek", "seem", "seen", "self", "sell", "send",
-      "sent", "shed", "ship", "shoe", "shop", "shot", "show", "shut", "sick",
-      "side", "sigh", "sign", "silk", "sing", "sink", "site", "size", "skin",
-      "skip", "slam", "slap", "slip", "slot", "slow", "snap", "snow", "soap",
-      "sock", "soft", "soil", "sold", "sole", "some", "song", "soon", "sort",
-      "soul", "soup", "sour", "span", "spin", "spot", "star", "stay", "stem",
-      "step", "stir", "stop", "suit", "sure", "swap", "swim", "tail", "take",
-      "tale", "talk", "tall", "tank", "tape", "task", "team", "tear", "tech",
-      "tell", "tend", "tent", "term", "test", "text", "than", "that", "them",
-      "then", "they", "thin", "this", "thus", "tick", "tide", "tidy", "tied",
-      "tier", "tile", "till", "time", "tiny", "tire", "told", "toll", "tone",
-      "took", "tool", "tops", "tore", "torn", "tour", "town", "trap", "tray",
-      "tree", "trim", "trio", "trip", "true", "tube", "tuck", "tune", "turn",
-      "twin", "type", "unit", "upon", "urge", "used", "user", "vast", "verb",
-      "very", "view", "void", "vote", "wage", "wait", "wake", "walk", "wall",
-      "want", "ward", "warm", "warn", "wash", "wave", "weak", "wear", "week",
-      "well", "went", "were", "west", "what", "when", "wide", "wife", "wild",
-      "will", "wind", "wine", "wing", "wire", "wise", "wish", "with", "wood",
-      "wool", "word", "wore", "work", "worm", "worn", "wrap", "yard", "year",
-      "yell", "your", "zero", "zone", "zoom"
+      "the", "is", "of", "to", "in", "other", "one", "any", "wise", "open",
+      "their", "next", "fox", "new", "most", "come", "are", "work", "duty",
+      "your", "try", "find", "do", "all", "some", "rural", "that", "glad",
+      "his", "be", "said", "ring", "five", "line", "nine", "file", "read",
+      "sits", "road", "bore", "save", "time", "bare", "nest", "must", "fish",
+      "wish", "with", "give", "warm", "tame", "ball", "hall", "love", "sick",
+      "from", "for", "farm", "once", "hill", "edu", "tech", "many", "upon",
+      "lazy", "toyed", "enjoy", "vouch", "cowed", "rowed", "offer", "leave",
+      "fiery", "tunic", "weary", "awoke", "times", "would", "river", "maker",
+      "usual", "swain", "fever", "reign", "catch", "money", "soars", "fresh",
+      "race", "small", "style", "teach", "below", "rusty", "power", "state",
+      "novel", "stone", "print", "silver", "gassed", "lapsed", "wastes",
+      "played", "weight", "seller", "lustre", "winner", "joiner", "preach",
+      "driver", "baffle", "typing", "afraid", "winter", "market", "doctor",
+      "labor", "sickle", "matter", "bauble", "honor", "flower", "secret",
+      "agency", "bright", "finish", "trifle", "office", "worker", "plenty",
+      "points", "children", "clockwork", "remittance", "punctuation",
+      "constitution", "common", "frequent", "requisite", "attractive",
+      "distinction", "arrangements", "sinful", "ambition", "novelties",
+      "yardsticks", "environment", "approximately", "summer", "umbrella",
+      "answering", "foundation", "explanation", "distinguished"
     ],
     "tierB": [
-      "action", "baking", "blending", "bright", "branch", "breath", "bridge",
-      "bringing", "calling", "caring", "change", "charge", "choice", "chrome",
-      "clarity", "climbing", "coding", "comment", "common", "create", "crunch",
-      "direct", "drift", "driving", "effort", "element", "ending", "energy",
-      "flight", "flowing", "focus", "forming", "fresh", "friend", "garden",
-      "gliding", "growth", "guiding", "handle", "health", "helping", "holding",
-      "import", "index", "intent", "island", "joining", "journal", "keeping",
-      "layout", "leading", "learning", "length", "lesson", "lifting", "listen",
-      "making", "manage", "master", "mentality", "method", "mindful", "motion",
-      "moving", "nature", "normal", "notice", "option", "origin", "pacing",
-      "path", "pattern", "planet", "player", "poetry", "polish", "potion",
-      "power", "profit", "prompt", "public", "quick", "quiet", "reading",
-      "reason", "record", "render", "repair", "result", "return", "rhythm",
-      "rising", "rolling", "sample", "screen", "search", "second", "sector",
-      "select", "signal", "silver", "simple", "single", "smooth", "source",
-      "spirit", "spring", "stable", "static", "steady", "stream", "stress",
-      "stride", "string", "strong", "studio", "system", "tackle", "talent",
-      "target", "theory", "thread", "thrive", "timing", "typing", "unique",
-      "update", "useful", "valley", "vector", "version", "visual", "volume",
-      "walking", "window", "winter", "wisdom", "worker", "writer", "yellow"
+      "lawyers", "streaks", "shipped", "hillside", "herewith", "proposals",
+      "shekels", "forward", "desired", "loophole", "jugglers", "strapples",
+      "hatless", "figures", "prepare", "feathery", "freehold", "struggles",
+      "thought", "thyself", "treated", "assessed", "prepared", "territory",
+      "quarter", "yodlers", "youthful", "although", "supplies", "guileless",
+      "freight", "further", "plougher", "shippers", "slightly", "telegraph",
+      "dutiful", "pleased", "goodwill", "tortuous", "property", "addressed",
+      "laughed", "kettles", "whiskers", "thorough", "repeated", "flashlight",
+      "petrols", "regular", "equipped", "lilliput", "etiquette", "powerfully",
+      "without", "waggish", "laughter", "kirkwall", "yesterday", "typewriter"
     ],
     "tierC": [
-      "algorithm", "architecture", "asynchronous", "authentication", "benchmark",
-      "calibration", "chronology", "component", "concurrency", "configuration",
-      "consistency", "constructor", "coordinate", "curriculum", "dashboard",
-      "debugging", "declaration", "dependency", "diagnostics", "distribution",
-      "ergonomics", "evaluation", "expression", "foundation", "framework",
-      "frequency", "generation", "graduation", "implementation", "increment",
-      "inheritance", "instruction", "integration", "interaction", "interface",
-      "iteration", "javascript", "keyboard", "kinesthetics", "maintenance",
-      "middleware", "module", "navigation", "normalization", "optimization",
-      "orchestration", "paragraph", "parameter", "performance", "persistence",
-      "precision", "progression", "prototype", "punctuation", "quantifier",
-      "recognition", "refactoring", "regression", "reliability", "repository",
-      "responsive", "sequencing", "simulation", "specification", "stability",
-      "stateful", "strategy", "structure", "synthesis", "telemetry",
-      "threshold", "throughput", "toolchain", "transcription", "transition",
-      "typescript", "validation", "velocity", "verification", "vocabulary"
+      "controlling", "typewriting", "functioning", "bureaucracy", "recognition",
+      "requirement", "restriction", "expectation", "corporation", "established",
+      "undertaking", "introducing", "limitation", "consumption", "departments",
+      "technocracy", "substantial", "translations", "appreciated", "environment",
+      "safeguarding", "improvements", "backwardness", "productivity",
+      "conservation", "announcement", "championship", "undertakings",
+      "development", "examinations", "circumstances", "metropolitans",
+      "requirements", "organization", "contribution", "unscientific",
+      "management", "assumption", "allocation", "preference", "accordance",
+      "increasing", "industrial", "suggestion", "employment", "motorcycle",
+      "efficiency", "commission", "victorious", "structure", "government",
+      "production", "discipline", "assistance", "investment", "leadership",
+      "magistrate", "additional", "federation", "wavelength"
     ]
   },
   "spotMistakeBank": {
     "1": [
       {
-        "prompt": "Look closely at this home-row typing log. Which option fixes the slip?",
-        "shown": "asdg jkl;",
-        "options": ["asdf jkl;", "asd; jklf", "asdj fkl;", "afsd jkl;"],
+        "prompt": "Budget I — Home Row anchor check! Which drill matches the exact home sequence?",
+        "shown": "asdgf ;lkjhj",
+        "options": ["asdfgf ;lkjhj", "asd;gf ;lkfhj", "afdsgf ;ljkhj", "asdgff ;lkjhh"],
         "correctIndex": 0,
-        "explanation": "Left index rested on G instead of anchoring on F. Reset onto the raised F bump for 'asdf jkl;'."
+        "explanation": "Left hand types a-s-d-f-g-f (returning to F) and right hand types ;-l-k-j-h-j (returning to J)."
       },
       {
-        "prompt": "Your right ring finger drifted off the home row. Which line is correct?",
-        "shown": "ask a glad kad;",
-        "options": ["ask a glad jad;", "ask a glad lad;", "ask a glad had;", "ask a glad sad;"],
-        "correctIndex": 1,
-        "explanation": "The word 'lad' uses Right Ring on L (next to J and K), not Right Middle on K."
+        "prompt": "Home row word check! Which word contains ONLY home row letters?",
+        "shown": "Check every letter carefully:",
+        "options": ["flask", "gola", "fish", "home"],
+        "correctIndex": 0,
+        "explanation": "'flask' uses f-l-a-s-k (all Home Row). 'gola', 'fish', and 'home' use letters from other rows."
       }
     ],
     "2": [
       {
-        "prompt": "Confusable top-row vowel order! Pick the correctly spelled word:",
-        "shown": "Their / Thier",
-        "options": ["thier", "their", "theri", "tehir"],
-        "correctIndex": 1,
-        "explanation": "'Their' follows e-before-i: Left Middle taps E, then Right Middle taps I cleanly."
+        "prompt": "Budget II — Upper row sequence! Which matches Exercise 3?",
+        "shown": "awerqfa ;olupj;",
+        "options": ["awerqfa ;oiupj;", "aqwerfa ;oiupj;", "awerqfa ;opiyj;", "awertfa ;oiupj;"],
+        "correctIndex": 0,
+        "explanation": "The right ring finger reaches 'o', and the right middle finger reaches 'i'—not 'l'."
       },
       {
-        "prompt": "Which finger owns the center top-row key 'y'?",
-        "shown": "typimg / typing",
-        "options": ["Left Index reaches Y", "Right Index reaches Y", "Right Middle reaches Y", "Left Middle reaches Y"],
+        "prompt": "Which top row word from PDF Exercise 2 is spelled cleanly?",
+        "shown": "porter / proter",
+        "options": ["proter", "porter", "potrer", "portre"],
         "correctIndex": 1,
-        "explanation": "T belongs to Left Index, while Y strictly belongs to Right Index (home key J)."
+        "explanation": "'porter' follows p-o-r-t-e-r smoothly across top and home rows."
       }
     ],
     "3": [
       {
-        "prompt": "A classic B/N center-line slip occurred. Pick the clean correction:",
-        "shown": "calm mind, nrave move",
-        "options": ["calm mind, mrave move", "calm mind, vrave move", "calm mind, brave move", "calm mind, craven move"],
-        "correctIndex": 2,
-        "explanation": "B belongs to Left Index (from F). N belongs to Right Index (from J). Respect the center split!"
+        "prompt": "Budget III — Index reach drill (Exercise 5)! Which is exact?",
+        "shown": "gftfrf hjyiuj",
+        "options": ["gftfrf hjyjuj", "gfrftf hjyjuj", "gftfgr hjyjuj", "gftfrf hjuyuj"],
+        "correctIndex": 0,
+        "explanation": "Right Index reaches h-j-y-j-u-j, returning to J after each top-row stretch."
       },
       {
-        "prompt": "Choose the right key for ending a clause with a comma:",
-        "shown": "read. pause, type",
-        "options": ["Right Ring taps comma", "Right Middle taps comma", "Right Pinky taps comma", "Right Index taps comma"],
+        "prompt": "Choose the right hand ownership for 't' and 'y':",
+        "shown": "thought / typewriter",
+        "options": ["Both Left Index", "T = Left Index, Y = Right Index", "T = Right Index, Y = Left Index", "Both Right Index"],
         "correctIndex": 1,
-        "explanation": "Right Middle sits on K and curls slightly downward-right to press the comma (,)."
+        "explanation": "Respect the center split: T belongs to Left Index and Y belongs to Right Index."
       }
     ],
     "4": [
       {
-        "prompt": "Spotting suffix drift! Select the accurately typed word:",
-        "shown": "consitency in typing",
-        "options": ["consistancy", "consistency", "consisdency", "consistensy"],
-        "correctIndex": 1,
-        "explanation": "'consistency' ends with -ency. Watch left-hand sequence c-o-n-s-i-s-t-e-n-c-y."
+        "prompt": "Budget IV — Bottom row sequence (Exercise 7)! Which matches?",
+        "shown": "azxcvf lkmnbh",
+        "options": ["azxcvf lkmnbj", "azxccf lkmnbj", "axzcvf lkmnbj", "azxcvf lkmnjb"],
+        "correctIndex": 0,
+        "explanation": "Always anchor back on 'j' at the end of l-k-m-n-b-j."
       },
       {
-        "prompt": "Spot the typo in this technical word:",
-        "shown": "perfomrance tuning",
-        "options": ["performace", "performance", "preformance", "performnace"],
-        "correctIndex": 1,
-        "explanation": "Reverse transposition ('rm' typed as 'mr'). Slow down slightly for rhythmic accuracy."
+        "prompt": "Which finger owns the center bottom-row key 'b'?",
+        "shown": "bombay / zebra",
+        "options": ["Left Index", "Right Index", "Left Middle", "Right Middle"],
+        "correctIndex": 0,
+        "explanation": "B belongs strictly to Left Index; N and M belong to Right Index."
       }
     ],
     "5": [
       {
-        "prompt": "Opposite-hand Shift rule! To type capital 'D' (left hand), which Shift key do you hold?",
-        "shown": "d -> D",
-        "options": ["Left Shift + Left Middle", "Right Shift + Left Middle", "Caps Lock", "Space + D"],
-        "correctIndex": 1,
-        "explanation": "Left-hand capitals always pair with Right Pinky holding Right Shift so neither hand twists."
+        "prompt": "Budget V — Alphabet reverse check! Pick the clean sequence:",
+        "shown": "zyxwvutsrqponmlkjihgfedbca,.",
+        "options": [
+          "zyxwvutsrqponmlkjihgfedcba,.",
+          "zyxwvutsrqponmlkjihgfdecba,.",
+          "zyxwvutsrqpomnlkjihgfedcba,.",
+          "zyxwvutsrqpnomlkjihgfedcba,."
+        ],
+        "correctIndex": 0,
+        "explanation": "Notice 'cba' at the end (not 'bca') — curl left middle for C, index for B, pinky for A."
       },
       {
-        "prompt": "Spot the punctuation confusion (semicolon vs apostrophe):",
-        "shown": "don;t stop practicing",
-        "options": ["don,t stop", "don't stop", "don\"t stop", "don:t stop"],
+        "prompt": "Spot the typo in this PDF Word Exercise 7 word:",
+        "shown": "typewrting",
+        "options": ["typeriting", "typewriting", "typewritting", "typwriting"],
         "correctIndex": 1,
-        "explanation": "Apostrophe (') is one key right of semicolon (;). Both belong to Right Pinky."
+        "explanation": "Missing 'i': type-writ-ing."
       }
     ],
     "6": [
       {
-        "prompt": "Which sentence has clean capitalization, spacing, and punctuation?",
-        "shown": "Review carefully:",
-        "options": [
-          "Focus builds speed ,accuracy follows.",
-          "focus builds speed, accuracy follows.",
-          "Focus builds speed, accuracy follows.",
-          "Focus builds speed,accuracy follows."
-        ],
-        "correctIndex": 2,
-        "explanation": "Capitalize the start, place no space before a comma, and one clean space right after it."
+        "prompt": "Budget VI — Number row drill (Exercise 11)! Which is exact?",
+        "shown": "123454 098768",
+        "options": ["123454 098767", "123454 098676", "123456 098767", "123545 098767"],
+        "correctIndex": 0,
+        "explanation": "Right index returns to 7 after reaching 6: 0-9-8-7-6-7."
       },
       {
-        "prompt": "Pick the correct homophone in context:",
-        "shown": "Keep ___ wrists level above the keys.",
-        "options": ["you're", "your", "yore", "yor"],
+        "prompt": "Opposite-hand Shift rule! To type capital 'G' (left index), hold:",
+        "shown": "Gandhiji",
+        "options": ["Left Shift + Left Index", "Right Shift + Left Index", "Caps Lock", "Space + G"],
         "correctIndex": 1,
-        "explanation": "'Your' is possessive (your wrists); 'you're' means 'you are'."
+        "explanation": "Always pair left-hand capitals with Right Pinky holding Right Shift."
+      }
+    ],
+    "7": [
+      {
+        "prompt": "Exercise 14 check! Which sentence has exact spacing and punctuation?",
+        "shown": "Review carefully:",
+        "options": [
+          "Lost time is never regained .",
+          "Lost time is never regained.",
+          "lost time is never regained.",
+          "Lost  time is never regained."
+        ],
+        "correctIndex": 1,
+        "explanation": "Start with capital L, use single spaces between words, and place no space before the period."
+      },
+      {
+        "prompt": "Touch Method principle from Budget Exercise 14:",
+        "shown": "Eyes position while typing:",
+        "options": [
+          "Stare at your fingertips",
+          "Look only at the copy/text you are typing",
+          "Watch the spacebar",
+          "Type only with two fingers"
+        ],
+        "correctIndex": 1,
+        "explanation": "Just as the PDF teaches: focus on the content text to type—never stare at the keyboard."
       }
     ]
   },
@@ -243,104 +223,136 @@
     {
       "id": 1,
       "badge": "Home Row",
-      "title": "Home Row Foundations",
-      "subtitle": "Lock onto the tactile F and J bumps, build ASDF JKL; symmetry, and reach G & H without looking.",
+      "title": "Chapter 1: Home Row (Budget I)",
+      "subtitle": "Start with asdfg ;lkjhj in order, reverse, mixed, then master every home-row word from Budget I & Exercise 1.",
       "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", " "],
       "allowShift": false,
       "subStages": [
-        { "id": "1.1", "label": "Keys f & j", "unlockedKeys": ["f", "j", " "], "kind": "drill", "drillText": "fff jjj fjf jfj ffjj jjff fj fj" },
-        { "id": "1.2", "label": "Keys d & k", "unlockedKeys": ["f", "j", "d", "k", " "], "kind": "drill", "drillText": "ddd kkk dkdk fjdk kdfj djdk fj" },
-        { "id": "1.3", "label": "Keys s & l", "unlockedKeys": ["f", "j", "d", "k", "s", "l", " "], "kind": "drill", "drillText": "sss lll slsl dfjk slfj ldsk fl" },
-        { "id": "1.4", "label": "Keys a & ;", "unlockedKeys": ["a", "s", "d", "f", "j", "k", "l", ";", " "], "kind": "drill", "drillText": "aaa ;;; a;a; asdf jkl; fdsa ;lkj" },
-        { "id": "1.5", "label": "Reach g & h", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", " "], "kind": "drill", "drillText": "fgf jhj gh hg fg jh glad half" },
-        { "id": "1.6", "label": "Home Words ★", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", " "], "kind": "word-gate", "wordPool": "homeRow", "wordCount": 10 }
+        { "id": "1.1", "label": "Sequence", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", " "], "kind": "drill", "drillText": "asdfgf ;lkjhj asdfgf ;lkjhj asdfgf ;lkjhj" },
+        { "id": "1.2", "label": "Reverse", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", " "], "kind": "drill", "drillText": ";lkjhj asdfgf ;lkjhj asdfgf ;lkjhj asdfgf" },
+        { "id": "1.3", "label": "Mixed", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", " "], "kind": "drill", "drillText": "fjdk slaf gfhj jhfg adsf lk;j ghfg hjkl" },
+        { "id": "1.4", "label": "Words A", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", " "], "kind": "drill", "drillText": "ask fad alas asks shad lads flags flask glass" },
+        { "id": "1.5", "label": "Words B", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", " "], "kind": "drill", "drillText": "jag fag fall hash glad sags galls halls salad" },
+        { "id": "1.6", "label": "Words C", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", " "], "kind": "drill", "drillText": "jak has jags gaff hall dash flash slash flasks" },
+        { "id": "1.7", "label": "Full Run ★", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", " "], "kind": "drill", "drillText": "lad sad lash adds gall gash shall lakhs dhalls add as ha gas gag ask ass" }
       ],
-      "blindPhrase": "sad lad flask",
-      "endurancePassage": "ask a glad lad; dash half a glass; flash a hall flag; a sad salad falls as dad asks",
-      "goal": { "minWpm": 10, "minAccuracy": 86, "bonusAccuracy": 94, "theoryPoints": 30, "goalPoints": 100, "bonusPoints": 40 }
+      "blindPhrase": "ask a glad lad; dash half a flask",
+      "endurancePassage": "add as ha gas gag ask ass fad all fall flag gash jag gall flash glass sad hall hash shall shad dala half flask agg kala lash kaka",
+      "goal": { "minWpm": 10, "minAccuracy": 86, "bonusAccuracy": 94, "theoryPoints": 30, "goalPoints": 120, "bonusPoints": 40 }
     },
     {
       "id": 2,
-      "badge": "Top Row",
-      "title": "Top Row Expansion",
-      "subtitle": "Extend fingers smoothly upward along diagonal lanes—strictly using home row plus unlocked top keys.",
+      "badge": "Upper Row",
+      "title": "Chapter 2: Upper Row (Budget II)",
+      "subtitle": "Follow Budget II Exercise 3 & PDF Exercise 2: sequence, reverse, mixed, then real upper-row words.",
       "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "],
       "allowShift": false,
       "subStages": [
-        { "id": "2.1", "label": "Keys e & i", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "e", "i", " "], "kind": "word-gate", "wordPool": "general", "wordCount": 9, "prefixText": "ded kik " },
-        { "id": "2.2", "label": "Keys r & u", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "e", "i", "r", "u", " "], "kind": "word-gate", "wordPool": "general", "wordCount": 9, "prefixText": "frf juj " },
-        { "id": "2.3", "label": "Keys t & y", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "e", "i", "r", "u", "t", "y", " "], "kind": "word-gate", "wordPool": "general", "wordCount": 10, "prefixText": "ftf jyj " },
-        { "id": "2.4", "label": "Keys w & o", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "e", "i", "r", "u", "t", "y", "w", "o", " "], "kind": "word-gate", "wordPool": "general", "wordCount": 10, "prefixText": "sws lol " },
-        { "id": "2.5", "label": "Keys q & p ★", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "word-gate", "wordPool": "general", "wordCount": 12 }
+        { "id": "2.1", "label": "Sequence A", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "awerqfa ;oiupj; awerqfa ;oiupj; awerqfa ;oiupj;" },
+        { "id": "2.2", "label": "Sequence B", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "qwert poiuy qwert poiuy qwert poiuy qwert poiuy" },
+        { "id": "2.3", "label": "Mixed", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "rewa upoi qtre yuip wera iopu poiuy qwert" },
+        { "id": "2.4", "label": "Words A", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "to tie too tope tot toy tri tree true tour rope row rat out" },
+        { "id": "2.5", "label": "Words B", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "pity porter poor pope poppet port upper trip towel root repute" },
+        { "id": "2.6", "label": "Full Run ★", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "power peep worry roop rooty yellow queer quite quiet equip query" }
       ],
       "blindPhrase": "quiet power flow",
-      "endurancePassage": "your steady hands lift upward with ease; true quiet power flows through every word you type",
-      "goal": { "minWpm": 15, "minAccuracy": 88, "bonusAccuracy": 95, "theoryPoints": 35, "goalPoints": 120, "bonusPoints": 45 }
+      "endurancePassage": "to tie too tope tot toy tri tree true tour rope row rat out pity porter poor pope poppet port upper trip towel root repute power peep",
+      "goal": { "minWpm": 14, "minAccuracy": 88, "bonusAccuracy": 94, "theoryPoints": 35, "goalPoints": 140, "bonusPoints": 45 }
     },
     {
       "id": 3,
-      "badge": "Bottom Row",
-      "title": "Bottom Row Expansion",
-      "subtitle": "Curl fingers inward toward the palm in pairs while keeping index anchors balanced on F and J.",
-      "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", " "],
+      "badge": "Index Reach",
+      "title": "Chapter 3: Index Reach (Budget III)",
+      "subtitle": "Master inner-column index stretches (gftfrf hjyjuj) and Budget III flowing words.",
+      "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "],
       "allowShift": false,
       "subStages": [
-        { "id": "3.1", "label": "Keys c & v", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "c", "v", " "], "kind": "word-gate", "wordPool": "general", "wordCount": 9, "prefixText": "dcd fvf " },
-        { "id": "3.2", "label": "Keys b & n", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "c", "v", "b", "n", " "], "kind": "word-gate", "wordPool": "general", "wordCount": 10, "prefixText": "fbf jnj " },
-        { "id": "3.3", "label": "Keys m & ,", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "c", "v", "b", "n", "m", ",", " "], "kind": "word-gate", "wordPool": "general", "wordCount": 10, "prefixText": "jmj k,k " },
-        { "id": "3.4", "label": "Keys z & x ★", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", " "], "kind": "word-gate", "wordPool": "general", "wordCount": 12 }
+        { "id": "3.1", "label": "Sequence", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "gftfrf hjyjuj gftfrf hjyjuj gftfrf hjyjuj" },
+        { "id": "3.2", "label": "Mixed", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "rtfg uyhj frgt juyh fgtr hjyu gtrf hyuj" },
+        { "id": "3.3", "label": "Words A", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "fish ahead larks quail reader flukes fiddle dead rails sales" },
+        { "id": "3.4", "label": "Words B", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "shekels forward desired loophole thought thyself treated" },
+        { "id": "3.5", "label": "Full Run ★", "unlockedKeys": ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", " "], "kind": "drill", "drillText": "freight further shippers slightly telegraph dutiful pleased" }
       ],
-      "blindPhrase": "calm mind, brave move",
-      "endurancePassage": "calm mind, brave move, clean habit. never rush across the lower row, combine balance and exact rhythm.",
-      "goal": { "minWpm": 20, "minAccuracy": 90, "bonusAccuracy": 96, "theoryPoints": 40, "goalPoints": 140, "bonusPoints": 50 }
+      "blindPhrase": "thoughtful quiet leadership",
+      "endurancePassage": "shekels forward desired loophole thought thyself treated assessed prepared territory freight further slightly telegraph",
+      "goal": { "minWpm": 18, "minAccuracy": 89, "bonusAccuracy": 95, "theoryPoints": 35, "goalPoints": 150, "bonusPoints": 45 }
     },
     {
       "id": 4,
-      "badge": "Alphabet",
-      "title": "Full Alphabet Mastery",
-      "subtitle": "Progress from simple CVC words to consonant blends, common suffixes, and technical vocabulary.",
-      "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", " "],
+      "badge": "Bottom Row",
+      "title": "Chapter 4: Bottom Row (Budget IV)",
+      "subtitle": "Follow Budget IV Exercise 7 & PDF Exercise 3: bottom sequence, reverse, mixed, then Z/X/V/B/N/M words.",
+      "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", "/", " "],
       "allowShift": false,
       "subStages": [
-        { "id": "4.1", "label": "Tier A · CVC", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", " "], "kind": "word-gate", "wordPool": "general", "wordCount": 11 },
-        { "id": "4.2", "label": "Tier B · Blends", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", " "], "kind": "word-gate", "wordPool": "tierB", "wordCount": 9 },
-        { "id": "4.3", "label": "Tier C · Tech ★", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", " "], "kind": "word-gate", "wordPool": "tierC", "wordCount": 7 }
+        { "id": "4.1", "label": "Sequence A", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", "/", " "], "kind": "drill", "drillText": "azxcvf lkmnbj azxcvf lkmnbj azxcvf lkmnbj" },
+        { "id": "4.2", "label": "Sequence B", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", "/", " "], "kind": "drill", "drillText": "zxcvb /.,mn zxcvb /.,mn zxcvb /.,mn zxcvb /.,mn" },
+        { "id": "4.3", "label": "Mixed", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", "/", " "], "kind": "drill", "drillText": "vczx bnm, xzcv ,.mn cvxz nm,b fvbj hnm," },
+        { "id": "4.4", "label": "Words A", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", "/", " "], "kind": "drill", "drillText": "fox wax zoo ooz zip zax size lozy cozy razer zeal maze zulum zinky zone zebra" },
+        { "id": "4.5", "label": "Words B", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", "/", " "], "kind": "drill", "drillText": "van xmas sun vain elbow come aunt zero model visit zigzag volume moon" },
+        { "id": "4.6", "label": "Full Run ★", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", "/", " "], "kind": "drill", "drillText": "amazed journal gambols pickling vineyard grizzled except jackets fixture appeared" }
       ],
-      "blindPhrase": "smooth typing rhythm",
-      "endurancePassage": "building strong reading habits improves typing precision. smooth consistent rhythm unlocks faster component coding and clear writing.",
-      "goal": { "minWpm": 25, "minAccuracy": 91, "bonusAccuracy": 96, "theoryPoints": 45, "goalPoints": 160, "bonusPoints": 55 }
+      "blindPhrase": "zero zigzag volume",
+      "endurancePassage": "fox wax zoo ooz zip zax size cozy razer zeal maze zone zebra van xmas vain elbow come aunt zero model visit zigzag volume moon",
+      "goal": { "minWpm": 21, "minAccuracy": 90, "bonusAccuracy": 95, "theoryPoints": 40, "goalPoints": 160, "bonusPoints": 50 }
     },
     {
       "id": 5,
-      "badge": "Shift & #s",
-      "title": "Shift, Capitals, Numbers & Punctuation",
-      "subtitle": "Master opposite-hand Shift chords, top-row number reaches, quotes, commas, and apostrophes.",
-      "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", ".", ";", ":", "'", "\"", "-", "?", "!", "/", " "],
-      "allowShift": true,
+      "badge": "A–Z & Words",
+      "title": "Chapter 5: Alphabet & Word Drills (Budget V)",
+      "subtitle": "Forward & reverse alphabet plus PDF Word Exercises 1–10.",
+      "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ";", ",", ".", "/", " "],
+      "allowShift": false,
       "subStages": [
-        { "id": "5.1", "label": "Shift Chords", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", " "], "allowShift": true, "kind": "drill", "drillText": "Aa Jj Ss Mm Dd Kk Ff Ll Zero Apex" },
-        { "id": "5.2", "label": "Numbers 0–9", "unlockedKeys": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", " ", "."], "allowShift": false, "kind": "drill", "drillText": "47 56 38 29 10 2026 95.5 100 34 81" },
-        { "id": "5.3", "label": "Punctuation ★", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", ".", ";", ":", "'", "\"", "-", "?", "!", "/", " "], "allowShift": true, "kind": "drill", "drillText": "Don't rush! Type \"100% clean\", hit 95+ acc; stay calm?" }
+        { "id": "5.1", "label": "A → Z", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ",", ".", " "], "kind": "drill", "drillText": "abcdefghijklmnopqrstuvwxyz., abcdefghijklmnopqrstuvwxyz.," },
+        { "id": "5.2", "label": "Z → A", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ",", ".", " "], "kind": "drill", "drillText": "zyxwvutsrqponmlkjihgfedcba,. zyxwvutsrqponmlkjihgfedcba,." },
+        { "id": "5.3", "label": "Word Ex. 1", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", " "], "kind": "drill", "drillText": "the is of to in other one any wise open their next fox new most come are work duty your try find" },
+        { "id": "5.4", "label": "Word Ex. 2", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", " "], "kind": "drill", "drillText": "ring five line nine file read sits road bore save time bare nest next must fish wish with give work" },
+        { "id": "5.5", "label": "Word Ex. 10", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", " "], "kind": "drill", "drillText": "points children clockwork remittance punctuation constitution common frequent requisite attractive" },
+        { "id": "5.6", "label": "Full Run ★", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", " "], "kind": "drill", "drillText": "controlling typewriting functioning bureaucracy recognition requirement restriction expectation environment" }
       ],
-      "blindPhrase": "Focus 2026: Stay calm!",
-      "endurancePassage": "In 2026, clean technique beats rushing! Hold the opposite Shift key for \"Exact\" capitals, and don't skip commas, periods, or numbers like 42, 95, and 100.",
-      "goal": { "minWpm": 28, "minAccuracy": 92, "bonusAccuracy": 96, "theoryPoints": 50, "goalPoints": 180, "bonusPoints": 60 }
+      "blindPhrase": "common frequent punctuation",
+      "endurancePassage": "safeguarding improvements backwardness productivity conservation announcement championship undertakings development examinations requirements organization contribution",
+      "goal": { "minWpm": 25, "minAccuracy": 91, "bonusAccuracy": 96, "theoryPoints": 45, "goalPoints": 180, "bonusPoints": 55 }
     },
     {
       "id": 6,
-      "badge": "Synthesis",
-      "title": "Sentence & Multi-Paragraph Synthesis",
-      "subtitle": "Combine full alphabet, capitalization, pacing, and endurance across structured multi-sentence passages.",
-      "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", ".", ";", ":", "'", "\"", "-", "?", "!", "/", " "],
+      "badge": "#s & Shift",
+      "title": "Chapter 6: Numbers & Shift Capitals (Budget VI)",
+      "subtitle": "Number row sequences, Indian comma-formatted numbers, opposite-hand Shift A–Z, and Capital word exercises.",
+      "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", ".", ";", ":", "'", "\"", "-", "?", "!", "/", "(", ")", "%", " "],
       "allowShift": true,
       "subStages": [
-        { "id": "6.1", "label": "Pacing Flow", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", ".", ";", ":", "'", "\"", "-", "?", "!", "/", " "], "allowShift": true, "kind": "drill", "drillText": "Great typists read ahead calmly. Let your eyes glide smoothly to the next word." },
-        { "id": "6.2", "label": "Tech Copy", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", ".", ";", ":", "'", "\"", "-", "?", "!", "/", " "], "allowShift": true, "kind": "drill", "drillText": "Clean TypeScript modules keep state predictable, telemetry accurate, and velocity high." },
-        { "id": "6.3", "label": "Final Run ★", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", ".", ";", ":", "'", "\"", "-", "?", "!", "/", " "], "allowShift": true, "kind": "drill", "drillText": "Touch typing transforms thought into text without hesitation. Keep shoulders low, wrists buoyant, and trust your muscle memory across every key." }
+        { "id": "6.1", "label": "Numbers A", "unlockedKeys": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", " "], "kind": "drill", "drillText": "123454 098767 123454 098767 123454 098767" },
+        { "id": "6.2", "label": "Numbers B", "unlockedKeys": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", " "], "kind": "drill", "drillText": "876 1973 1847 23,846 10,746 1,37,946 424 5567" },
+        { "id": "6.3", "label": "CAPS A–Z", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ".", ",", " "], "allowShift": true, "kind": "drill", "drillText": "ABCDEFGHIJKLMNOPQRSTUVWXYZ.," },
+        { "id": "6.4", "label": "Aa Bb Cc", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ".", ",", " "], "allowShift": true, "kind": "drill", "drillText": "Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz.," },
+        { "id": "6.5", "label": "Ex. 13 Caps", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", " "], "allowShift": true, "kind": "drill", "drillText": "July Canada Gandhiji Minister Registered Sita Kerala Varghese Delivery Swamimalai Tamilnadu Department" },
+        { "id": "6.6", "label": "Pangram ★", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ".", ",", " "], "allowShift": true, "kind": "drill", "drillText": "The quick brown fox Jumps upon right over a lazy dog. Pack my box with five dozen liquor jugs." }
       ],
-      "blindPhrase": "Thought flows directly to text.",
-      "endurancePassage": "Touch typing is a quiet superpower. When every finger owns its lane and returns home to F and J, your eyes stay free to focus on ideas rather than keycaps. Practice 10 calm minutes each day, aim for 96% accuracy first, and steady speed follows effortlessly.",
-      "goal": { "minWpm": 34, "minAccuracy": 94, "bonusAccuracy": 97, "theoryPoints": 60, "goalPoints": 240, "bonusPoints": 80 }
+      "blindPhrase": "July Canada Gandhiji 2026",
+      "endurancePassage": "July Canada Gandhiji Minister Registered Sita Kerala Varghese Delivery Swamimalai Leela Bezwada Strictly Tamilnadu Department March Janatha Govindan Secretary",
+      "goal": { "minWpm": 28, "minAccuracy": 92, "bonusAccuracy": 96, "theoryPoints": 50, "goalPoints": 200, "bonusPoints": 60 }
+    },
+    {
+      "id": 7,
+      "badge": "Passages",
+      "title": "Chapter 7: Sentences & Passages (Ex. 14–20)",
+      "subtitle": "Real touch-typing speed sentences, symbols, pledge, and full endurance passages straight from Budget VI.",
+      "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", ".", ";", ":", "'", "\"", "-", "?", "!", "/", "(", ")", "%", " "],
+      "allowShift": true,
+      "subStages": [
+        { "id": "7.1", "label": "Ex. 14 A", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ",", ".", "'", "-", " "], "allowShift": true, "kind": "drill", "drillText": "Lost time is never regained. Get up early and do your work. Honest work always brings its reward." },
+        { "id": "7.2", "label": "Ex. 14 B", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ",", ".", " "], "allowShift": true, "kind": "drill", "drillText": "It is essential to use the touch method. High speed is within the capacity of every typist." },
+        { "id": "7.3", "label": "Ex. 15", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ",", ".", "?", " "], "allowShift": true, "kind": "drill", "drillText": "Five prizes were quickly distributed by the judge to examinees. A quick brown fox slowly jumped over the lazy dog." },
+        { "id": "7.4", "label": "Ex. 16", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", ".", "/", "%", " "], "allowShift": true, "kind": "drill", "drillText": "The French Revolution was in 1789. The partition of India affected more than 50% of our people. I gave him a cheque for Rs.100.50 P." },
+        { "id": "7.5", "label": "Ex. 18", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ",", ".", " "], "allowShift": true, "kind": "drill", "drillText": "India is my country, all INDIANS are my BROTHERS and SISTERS. I love my country and I am proud of its rich and varied heritage." },
+        { "id": "7.6", "label": "Ex. 19", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ",", ".", " "], "allowShift": true, "kind": "drill", "drillText": "Our nation has some symbols. We love and honour these symbols. The Asoka Pillar is one of these national symbols." },
+        { "id": "7.7", "label": "Ex. 20 ★", "unlockedKeys": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", ",", ".", " "], "allowShift": true, "kind": "drill", "drillText": "Accidents may happen at home or in the streets. As a result, one or more persons may be injured. It is therefore wise to take some precautions." }
+      ],
+      "blindPhrase": "Honest work always brings its reward.",
+      "endurancePassage": "Our National Flag has the Asoka Chakra on it. This wheel is the symbol of DHARMA. If we always do the right things, we follow DHARMA. The twenty-four spokes in the wheel show the differences between our people. A small circle connects these spokes. It shows that we are one.",
+      "goal": { "minWpm": 32, "minAccuracy": 94, "bonusAccuracy": 97, "theoryPoints": 60, "goalPoints": 250, "bonusPoints": 80 }
     }
   ]
 }

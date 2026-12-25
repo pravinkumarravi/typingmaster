@@ -58,7 +58,7 @@ export const ScoreLedgerPanel: React.FC = () => {
       <div className="lg:col-span-5 flex flex-col gap-3 min-h-0">
         <div className="studio-card rounded-2xl p-4 flex-1 min-h-0 flex flex-col">
           <h3 className="font-display text-sm font-bold mb-2 shrink-0">
-            All 6 Curriculum Stages (4★ to Unlock)
+            All 7 PDF Chapters (Complete All Steps @ 4★ to Unlock)
           </h3>
           <div className="flex-1 min-h-0 flex flex-col justify-between gap-1.5">
             {LESSONS.map((l) => {
@@ -110,7 +110,7 @@ export const ScoreLedgerPanel: React.FC = () => {
             <span>Placement Shortcut (Skip Already Mastered Rows)</span>
           </div>
           <div className="flex flex-wrap gap-1.5">
-            {[2, 3, 4, 5, 6].map((st) => (
+            {[2, 3, 4, 5, 6, 7].map((st) => (
               <button
                 key={st}
                 onClick={() => unlockUpToStage(st)}

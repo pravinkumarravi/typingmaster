@@ -55,14 +55,22 @@ export const TypingGameArena: React.FC<TypingGameArenaProps> = ({
   const [anchorF, setAnchorF] = useState(false)
   const [anchorJ, setAnchorJ] = useState(false)
 
-  // Curriculum Engine sub-stages (strict unlockedKeys gate!)
+  // Curriculum Engine sub-stages (strict unlockedKeys gate + persisted completion!)
   const stage = useMemo(() => getStageById(lesson.id), [lesson.id])
   const totalGuidedStages = stage.subStages.length
+  const persistedDoneIds = progress?.completedSubStages ?? []
   const [stageIdx, setStageIdx] = useState(0)
   const [drillSeed, setDrillSeed] = useState(11)
-  const [completedStages, setCompletedStages] = useState<number[]>([])
   const [mistakeIndices, setMistakeIndices] = useState<Set<number>>(() => new Set())
   const lastKeyTimeRef = useRef<number | null>(null)
+
+  const completedStages = useMemo(
+    () =>
+      stage.subStages
+        .map((sub, i) => (persistedDoneIds.includes(sub.id) ? i : -1))
+        .filter((i) => i >= 0),
+    [stage.subStages, persistedDoneIds]
+  )
 
   const currentSubStage = stage.subStages[Math.min(stageIdx, stage.subStages.length - 1)]
 
@@ -129,7 +137,6 @@ export const TypingGameArena: React.FC<TypingGameArenaProps> = ({
 
   useEffect(() => {
     setStageIdx(0)
-    setCompletedStages([])
     resetRound()
     setAnchorF(false)
     setAnchorJ(false)
@@ -186,7 +193,7 @@ export const TypingGameArena: React.FC<TypingGameArenaProps> = ({
     Boolean(lastDrillResult) &&
     lastDrillResult!.lessonId === lesson.id &&
     lastDrillResult!.stars >= 4
-  const canAdvanceToNextLevel = meetsFourStars && lesson.id < 6
+  const canAdvanceToNextLevel = meetsFourStars && lesson.id < 7
 
   const handleProceedNext = useCallback(() => {
     if (!meetsFourStars) {
@@ -271,6 +278,8 @@ export const TypingGameArena: React.FC<TypingGameArenaProps> = ({
 
           const res = recordDrillResult({
             lessonId: lesson.id,
+            subStageId: currentSubStage.id,
+            totalSubStages: totalGuidedStages,
             mode: practiceMode,
             wpm: finalWpm,
             accuracy: finalAcc,
@@ -278,10 +287,6 @@ export const TypingGameArena: React.FC<TypingGameArenaProps> = ({
             charactersTyped: nextIndex,
             durationSec: Math.round(duration),
           })
-          // Only mark a sub-stage complete when earning 4★+!
-          if (res.stars >= 4) {
-            setCompletedStages((prev) => (prev.includes(stageIdx) ? prev : [...prev, stageIdx]))
-          }
           setIsComplete(true)
           setShowCelebration(true)
           setCompleteAt(now)
@@ -584,10 +589,10 @@ export const TypingGameArena: React.FC<TypingGameArenaProps> = ({
               <div>
                 <h3 className="font-display text-base sm:text-lg font-bold leading-tight flex items-center gap-2">
                   {lastDrillResult.newlyUnlockedLessonId
-                    ? `Level ${lastDrillResult.newlyUnlockedLessonId} Unlocked!`
+                    ? `Chapter ${lastDrillResult.newlyUnlockedLessonId} Unlocked!`
                     : lastDrillResult.stars >= 4
                     ? '4★+ Mastery!'
-                    : `Need 4★ to Unlock Stage ${Math.min(6, lesson.id + 1)}`}
+                    : `Need 4★ to Unlock Chapter ${Math.min(7, lesson.id + 1)}`}
                   {lastDrillResult.pointsAwarded.total > 0 && (
                     <span className="rounded-full bg-emerald-500 text-white px-2.5 py-0.5 font-mono text-[11px]">
                       +{lastDrillResult.pointsAwarded.total} pts

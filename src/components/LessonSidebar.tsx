@@ -56,7 +56,7 @@ export const LessonSidebar: React.FC = () => {
             const isUnlocked = unlockedLessonIds.includes(lesson.id)
             const isActive = lesson.id === activeLessonId && workspaceTab !== 'ledger'
             const prog = lessonProgress[lesson.id]
-            const isDone = (prog?.bestStars ?? 0) >= 4
+            const isDone = Boolean(prog?.goalAchieved)
             const maxL = lesson.goal.theoryPoints + lesson.goal.goalPoints + lesson.goal.bonusPoints
 
             return (

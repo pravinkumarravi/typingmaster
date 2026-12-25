@@ -126,6 +126,7 @@ export interface LessonProgress {
   attempts: number
   pointsEarned: number
   quizGates: Partial<Record<QuizGateKind, boolean>>
+  completedSubStages: string[]
 }
 
 export interface PointEvent {

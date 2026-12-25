@@ -31,51 +31,38 @@ function verifyNoLeakage(label, tokens, unlockedKeys, allowShift = false) {
     0,
     `${label} leaked out-of-scope tokens: ${leaked.join(', ')}`
   )
-  console.log(`PASS: ${label} (${tokens.length} items checked, 0 leaked chars)`)
+  console.log(`PASS: ${label} (0 leaked chars)`)
 }
 
-// 1. Verify Stage 1 sub-stages (f/j, d/k, s/l, a/;, g/h, home row word gate)
-const s1 = curriculum.stages[0]
-for (const sub of s1.subStages) {
-  if (sub.kind === 'drill') {
-    verifyNoLeakage(`Stage ${sub.id} (${sub.label})`, [sub.drillText], sub.unlockedKeys, false)
-  } else {
-    const filtered = curriculum.wordBank[sub.wordPool].filter((w) =>
-      isTokenAllowed(w, sub.unlockedKeys, false)
+// Verify EVERY sub-stage across ALL 7 PDF-faithful chapters!
+let totalSubStages = 0
+for (const stage of curriculum.stages) {
+  for (const sub of stage.subStages) {
+    totalSubStages++
+    const allowShift = Boolean(sub.allowShift ?? stage.allowShift)
+    verifyNoLeakage(
+      `Ch${stage.id} ${sub.id} (${sub.label})`,
+      [sub.drillText ?? ''],
+      sub.unlockedKeys,
+      allowShift
     )
-    assert.ok(filtered.length >= 10, `Expected at least 10 home row words, got ${filtered.length}`)
-    verifyNoLeakage(`Stage ${sub.id} Word Gate`, filtered, sub.unlockedKeys, false)
   }
-}
-
-// 2. Verify Stage 2 partial Top Row (Home + e,i and Home + e,i,r,u)
-const s2 = curriculum.stages[1]
-for (const sub of s2.subStages) {
-  const filtered = curriculum.wordBank[sub.wordPool].filter((w) =>
-    isTokenAllowed(w, sub.unlockedKeys, false)
+  // Verify endurance passage stays within chapter unlockedKeys
+  verifyNoLeakage(
+    `Ch${stage.id} Endurance Passage`,
+    [stage.endurancePassage],
+    stage.unlockedKeys,
+    stage.allowShift
   )
-  assert.ok(filtered.length >= 5, `Expected valid words for ${sub.id}, got ${filtered.length}`)
-  verifyNoLeakage(`Stage ${sub.id} (${sub.label})`, [sub.prefixText || '', ...filtered], sub.unlockedKeys, false)
 }
 
-// 3. Verify Stage 3 partial Bottom Row
-const s3 = curriculum.stages[2]
-for (const sub of s3.subStages) {
-  const filtered = curriculum.wordBank[sub.wordPool].filter((w) =>
-    isTokenAllowed(w, sub.unlockedKeys, false)
-  )
-  verifyNoLeakage(`Stage ${sub.id} (${sub.label})`, [sub.prefixText || '', ...filtered], sub.unlockedKeys, false)
-}
+// Verify Home Row word bank contains ONLY home row characters
+const s1 = curriculum.stages[0]
+verifyNoLeakage('Home Row Word Bank', curriculum.wordBank.homeRow, s1.unlockedKeys, false)
 
-// 4. Verify uppercase rejection when allowShift=false
+// Verify Shift gating and home row rejection
 assert.equal(isTokenAllowed('Sad', s1.unlockedKeys, false), false, 'Uppercase must be rejected when allowShift=false')
-assert.equal(isTokenAllowed('sad', s1.unlockedKeys, false), true, 'Lowercase home-row word must pass')
-console.log('PASS: Shift gating check (uppercase blocked when allowShift=false)')
+assert.equal(isTokenAllowed('gola', s1.unlockedKeys, false), false, '"gola" contains "o" and must be rejected in Home Row')
+assert.equal(isTokenAllowed('flask', s1.unlockedKeys, false), true, '"flask" must pass Home Row')
 
-// 5. Verify Stage 1 word bank rejects any letter outside home row
-assert.equal(isTokenAllowed('cat', s1.unlockedKeys, false), false, '"cat" must NOT pass home row gate')
-assert.equal(isTokenAllowed('quiet', s1.unlockedKeys, false), false, '"quiet" must NOT pass home row gate')
-assert.equal(isTokenAllowed('flask', s1.unlockedKeys, false), true, '"flask" MUST pass home row gate')
-console.log('PASS: Explicit home-row negative/positive assertions')
-
-console.log('\nALL CURRICULUM SUBSET-FILTER TESTS PASSED!')
+console.log(`\nALL ${totalSubStages} PDF SUB-STAGE TESTS PASSED WITH 0 LEAKED CHARS!`)

@@ -26,6 +26,7 @@ function createInitialProgress(): Record<number, LessonProgress> {
       attempts: 0,
       pointsEarned: 0,
       quizGates: {},
+      completedSubStages: [],
     }
   }
   return map
@@ -71,8 +72,11 @@ interface TypingState {
   markTheoryWatched: (lessonId: number) => void
   passTheoryQuiz: (lessonId: number) => void
   markQuizGatePassed: (lessonId: number, gate: QuizGateKind) => void
+  markSubStageMastered: (lessonId: number, subStageId: string) => void
   recordDrillResult: (payload: {
     lessonId: number
+    subStageId?: string
+    totalSubStages?: number
     mode: PracticeMode
     wpm: number
     accuracy: number
@@ -241,8 +245,26 @@ export const useTypingStore = create<TypingState>()(
         get().markQuizGatePassed(lessonId, 'spot')
       },
 
+      markSubStageMastered: (lessonId, subStageId) =>
+        set((state) => {
+          const prog = state.lessonProgress[lessonId] ?? createInitialProgress()[lessonId]
+          const prev = prog.completedSubStages ?? []
+          if (prev.includes(subStageId)) return state
+          return {
+            lessonProgress: {
+              ...state.lessonProgress,
+              [lessonId]: {
+                ...prog,
+                completedSubStages: [...prev, subStageId],
+              },
+            },
+          }
+        }),
+
       recordDrillResult: ({
         lessonId,
+        subStageId,
+        totalSubStages,
         mode,
         wpm,
         accuracy,
@@ -267,14 +289,28 @@ export const useTypingStore = create<TypingState>()(
             ? 2
             : 1
 
-        const goalPointsAwarded = goalMet && !prog.goalAchieved ? lesson.goal.goalPoints : 0
-        const bonusPointsAwarded = bonusMet && !prog.bonusAchieved ? lesson.goal.bonusPoints : 0
+        // Persist sub-stage mastery ONLY when earning 4★+!
+        const prevSubs = prog.completedSubStages ?? []
+        const nextSubs =
+          stars >= 4 && subStageId && !prevSubs.includes(subStageId)
+            ? [...prevSubs, subStageId]
+            : prevSubs
+        const allSubStagesComplete =
+          totalSubStages !== undefined ? nextSubs.length >= totalSubStages : stars >= 4
+
+        const goalPointsAwarded =
+          goalMet && allSubStagesComplete && !prog.goalAchieved ? lesson.goal.goalPoints : 0
+        const bonusPointsAwarded =
+          bonusMet && allSubStagesComplete && !prog.bonusAchieved ? lesson.goal.bonusPoints : 0
         const totalAwarded = goalPointsAwarded + bonusPointsAwarded
 
         const nextLessonId = lessonId + 1
         const hasNextLesson = LESSONS.some((l) => l.id === nextLessonId)
         const shouldUnlockNext =
-          stars >= 4 && hasNextLesson && !state.unlockedLessonIds.includes(nextLessonId)
+          stars >= 4 &&
+          allSubStagesComplete &&
+          hasNextLesson &&
+          !state.unlockedLessonIds.includes(nextLessonId)
 
         const newEvents: PointEvent[] = []
         if (goalPointsAwarded > 0) {
@@ -336,13 +372,14 @@ export const useTypingStore = create<TypingState>()(
             ...state.lessonProgress,
             [lessonId]: {
               ...prog,
-              goalAchieved: prog.goalAchieved || goalMet,
-              bonusAchieved: prog.bonusAchieved || bonusMet,
+              goalAchieved: prog.goalAchieved || (goalMet && allSubStagesComplete),
+              bonusAchieved: prog.bonusAchieved || (bonusMet && allSubStagesComplete),
               bestWpm: Math.max(prog.bestWpm, wpm),
               bestAccuracy: Math.max(prog.bestAccuracy, accuracy),
               bestStars: Math.max(prog.bestStars ?? 0, stars),
               attempts: prog.attempts + 1,
               pointsEarned: prog.pointsEarned + totalAwarded,
+              completedSubStages: nextSubs,
             },
           },
         })
@@ -365,7 +402,7 @@ export const useTypingStore = create<TypingState>()(
         }),
     }),
     {
-      name: 'keycraft-studio-v2',
+      name: 'typingmaster-v3-pdf',
       partialize: (state) => ({
         theme: state.theme,
         soundEnabled: state.soundEnabled,

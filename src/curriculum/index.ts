@@ -7,7 +7,7 @@ export interface SubStageDef {
   allowShift?: boolean
   kind: 'drill' | 'word-gate'
   drillText?: string
-  wordPool?: 'homeRow' | 'general' | 'tierB' | 'tierC'
+  wordPool?: 'homeRow' | 'topRow' | 'bottomRow' | 'general' | 'tierB' | 'tierC'
   wordCount?: number
   prefixText?: string
 }
@@ -46,6 +46,8 @@ export interface CurriculumData {
   version: string
   wordBank: {
     homeRow: string[]
+    topRow: string[]
+    bottomRow: string[]
     general: string[]
     tierB: string[]
     tierC: string[]
